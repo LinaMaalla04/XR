@@ -1,0 +1,271 @@
+fileFormatVersion: 2
+guid: e651734b91cc2544db9fc6f598b9b278
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.001
+    second: {fileID: 2100000, guid: f2b4ca48227a61e499c9053b17ac2073, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.002
+    second: {fileID: 2100000, guid: 4457ac38931bc8a4992f32666ddd0185, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.003
+    second: {fileID: 2100000, guid: 693c47ba9bb8ba449b0b34bf5682c83f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.004
+    second: {fileID: 2100000, guid: 12cd30e3c5bc4e64d9dfd4cb4b8b0181, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.005
+    second: {fileID: 2100000, guid: 1cc1026a59d46174a89c0d988ed0125a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.006
+    second: {fileID: 2100000, guid: 233b4ec498c7ca74fa4af7bb215a7481, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.007
+    second: {fileID: 2100000, guid: 3e436b4777f470c40ad3a0fc4cc3b99e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.008
+    second: {fileID: 2100000, guid: 71ebdc4ad9ea4d04e9f3eb46874816e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.009
+    second: {fileID: 2100000, guid: a80ab642855a568478200aa1b9886316, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.010
+    second: {fileID: 2100000, guid: 4be004c319514df459ba298e5e4e9097, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_BasicMaterial.011
+    second: {fileID: 2100000, guid: b6972ae8c0d94ac429afe84ba75a9f07, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.001
+    second: {fileID: 2100000, guid: d5c7f7e700f109344b55c1df07223124, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.002
+    second: {fileID: 2100000, guid: 9703a1a983018cc4abb3f7d1407e59ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.003
+    second: {fileID: 2100000, guid: 063e5355d1ac80340bd9730617679631, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.004
+    second: {fileID: 2100000, guid: b59bd81ec2936c6439db9d9746c1df6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.005
+    second: {fileID: 2100000, guid: 4454d6e9f0794d242b39e4eb2025df5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.006
+    second: {fileID: 2100000, guid: a1790241015f0084d9f187d2aeec975f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.007
+    second: {fileID: 2100000, guid: 01b3c4813f0cd1d4ab7c2c4421520b14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.008
+    second: {fileID: 2100000, guid: 9d2a431e22c52984689a8601c8a998fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.009
+    second: {fileID: 2100000, guid: 244ba847cfa601144b3c49229ba7bdff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.010
+    second: {fileID: 2100000, guid: ea4fc9a66aa1bda4299e2689bca58a21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.011
+    second: {fileID: 2100000, guid: f3ae1877afba21042b93a62f3989a944, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.012
+    second: {fileID: 2100000, guid: 3f9ebf920ae083b4cb5f59a2941d07c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.013
+    second: {fileID: 2100000, guid: c26c60b4625d9424e9063e53fa66d14a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.014
+    second: {fileID: 2100000, guid: a2ccb215389fa3f468738fe6033298e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.015
+    second: {fileID: 2100000, guid: 0cef45a385152e547848b5f67f674df0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.016
+    second: {fileID: 2100000, guid: eb8654320949c3d458eeea756a643acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.017
+    second: {fileID: 2100000, guid: e40f9d4f5ae89d947a65202ef884d432, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.018
+    second: {fileID: 2100000, guid: 910b590b454749f40b86e2f14456bbb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.019
+    second: {fileID: 2100000, guid: bef8931fe4e04a34ba3e48e4a4773b73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_Electrical_Details.020
+    second: {fileID: 2100000, guid: b65def2660e43d144a34432be8d4ebc5, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
